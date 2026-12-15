@@ -7,7 +7,7 @@ const OPS = PAGES.filter(p => p.kind === 'op');
 const FTS = PAGES.filter(p => p.kind === 'ft');
 const DOCS = PAGES.filter(p => p.kind === 'doc');
 const $ = s => document.querySelector(s);
-const main = $("#main"), topEl = $("#top"), side = $('#side');
+const main = $('#main'), topEl = $('#top'), side = $('#side');
 
 /* ---------- réglages (mémorisés sur l'appareil) ---------- */
 const KEY = 'op-pit-v1';
